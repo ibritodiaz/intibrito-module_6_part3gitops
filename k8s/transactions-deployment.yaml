@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: transactions
-        image: ghcr.io/ibritodiaz/intibrito-banking-app/transactions:sha-placeholder
+        image: ghcr.io/ibritodiaz/intibrito-banking-app/transactions:5b3e7901152a00b31e3ed03025e186fc3fb6dc54
         ports:
         - containerPort: 3000
         env:
