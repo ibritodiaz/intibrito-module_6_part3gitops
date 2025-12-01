@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: backend
-        image: ghcr.io/ibritodiaz/intibrito-banking-app/backend:5b3e7901152a00b31e3ed03025e186fc3fb6dc54
+        image: ghcr.io/ibritodiaz/intibrito-banking-app/backend:latest
         ports:
         - containerPort: 5000
         env:
